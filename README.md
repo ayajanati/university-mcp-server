@@ -2,7 +2,7 @@
 
 A small Spring Boot application that exposes "university" operations as **MCP (Model Context Protocol) tools** over stdio, using Spring AI's MCP Server Starter.
 
-It's meant to be used together with the companion client project: **[demo-universite-client](https://github.com/ayajanati/demo-universite-client)**.
+It's meant to be used together with the companion client project: **[University-mcp-client](https://github.com/ayajanati/University-MCP-Client.git)**.
 
 ## Tools exposed
 
